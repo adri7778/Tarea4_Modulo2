@@ -1,0 +1,8 @@
+Las tecnologías abiertas permiten que las comunidades resuelvan problemas locales con total autonomía, soberanía digital y sin dependencias corporativas. 
+Utilizar herramientas gratuitas y accesibles reduce radicalmente las barreras económicas, permitiendo que iniciativas ciudadanas con presupuestos limitados creen plataformas de alto impacto.
+ Al elegir un entorno como Node.js, se aprovecha el ecosistema de JavaScript, facilitando que personas con conocimientos básicos de programación web puedan sumarse al desarrollo.
+  La inmensa cantidad de librerías disponibles en su comunidad acelera la creación de prototipos funcionales para reportes ciudadanos, mapeos comunitarios o ayuda humanitaria. 
+  Además, la transparencia del código abierto garantiza que los datos de los vecinos se gestionen de forma ética, auditable y segura. 
+  Esta capacidad de personalización total asegura que la tecnología se adapte fielmente a las realidades culturales y sociales del territorio.
+Al no depender de licencias privativas, los proyectos pueden replicarse, escalarse y mantenerse vivos de manera colaborativa a lo largo del tiempo. 
+En conclusión, el software libre democratiza la innovación y empodera a los ciudadanos para diseñar sus propios futuros digitales.
